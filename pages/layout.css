@@ -1,0 +1,349 @@
+/*using simple selectors: element, class, id 
+html{
+    commented width: 100%; 
+   
+}
+
+.ourClass{
+    width: 100%;
+    background-color: lightcoral;
+    padding: 40px auto;
+}
+
+#myId{
+    right: 0;
+    background-color: aquamarine;
+    width: 20%;
+
+}
+
+h1, h2, h3, h4, h5, h6, p{
+    text-align: justify;
+}
+
+commented Pseudo-classes
+a{
+    text-decoration: none;
+}
+
+commentedstarting here
+a:hover{
+    text-decoration: overline;
+    color: blue;
+    font-size: 30px;
+}
+commented for table
+tr:first-child{
+    background-color: blanchedalmond;
+}
+commented for attribute selection
+input[type="text"]{
+    width: 200px;
+    height: 50px;
+    border-radius: 5px;
+    border-color: blueviolet;
+
+}
+/*
+
+/*color*/ 
+/*
+.somet{
+background-image: url('../media/html5-logo.png') ;
+background-repeat: no-repeat;
+min-height: 100px; commented pour donner hauteur
+background-size: cover;
+background-attachment: fixed;
+background-position: center;
+
+border: 2px solid red; solid is for border style u can also use none,hidden,dotted,dashed,solid,double,groove,ridge,inset,outset
+border-radius: 7px; for border radius tt court (tt les bordures) ou carrement tu utilises border-top-left(ou right)-radius afin de preciser ce que tu veux changer use px or %
+width: 70%;
+margin: 40px;  space top right bottom left or individual values and add auto  
+padding-left: 40px; espacement à gauche
+padding-bottom: 40px; espacement en bas ou carrement mettre un padding mais avec des valeurs spécifiques
+}
+*/
+
+body{
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.col{
+    /*width:30%;
+    margin: 0 auto;
+    padding:0 auto; */
+    display:flex; /*to make the divs inline and not stacked on top of each other but beside each other*/
+    flex-direction: row; /*to make the divs inline and not stacked on top of each other but beside each other*/ 
+    flex-wrap: wrap; /*to make the divs inline and not stacked on top of each other but beside each other*/ 
+    flex: auto; /*to make the divs inline and not stacked on top of each other but beside each other*/
+}
+
+.ourClass{
+    padding: 15px;
+}
+
+
+
+
+
+/*flex and inline block*/
+.imgwr{
+    
+    overflow: hidden; /*to hide the part of the image that is outside the div*/
+    border: 1px solid gray;
+    box-shadow: 10px 5px 5px gray, 0 8px 6px 0 green; /*for shadow effect, and instead of using the name of the color we used rgba(the 4,numbers) ou encore ajouter pour chaque cote*/ 
+   /* max-width: 20%; to make the divs inline and not stacked on top of each other but beside each other
+    /*width: 32.5%;
+    display: inline-block; to make the divs inline and not stacked on top of each other but beside each other
+    */
+    flex: 20%;
+    margin: 20px;
+    }
+
+    @media(max-width: 800px) {
+
+        .col{
+            /*flex: 100%;*/
+            flex-direction: column; 
+        }
+
+        .imgwr{
+            width: 100%;
+            max-width: 100%;
+            flex: 100%;
+            padding: 0;
+            margin: 0;
+        }
+
+    }
+
+/*@media only screen and (max-width: 768px){ for responsive design, when the screen size is less than 768px, the following css will be applied
+
+    .imgwr{
+        width: 100%;
+        color: red;
+    }
+}
+
+@media only screen and (min-width: 1000px){ for responsive design, when the screen size is less than 768px, the following css will be applied
+
+    .imgwr{
+        width: 49%;
+        color: blue;
+    }
+} */
+
+/*shadow*/
+.imgwr h4{
+    text-shadow: (34, 245, 35, 0.4); /*for shadow effect on text, and instead of using the name of the color we used rgba(the 4,numbers)*/
+}
+
+.imgwr > img{
+    width: 100%;
+    height: 350px;
+    transition: all 0.5s linear; /*transition is for the effect of zooming in and out*/
+}
+
+.imgwr > img:hover{
+    -moz-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    -o-transform: scale(1.1);
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1); /*scale is for zooming in and out*/
+}
+
+.imgwr p, .imgwr h4{
+    padding-left: 10px;
+}
+
+section{
+    display: grid; /*put the articles in a grid seperate layout*/
+    grid-template-columns: auto auto auto;
+    grid-gap: 10px;
+    padding: 10px;
+}
+section > article{
+    background-color: lightblue;
+
+}
+
+.container{
+    position: relative;
+}
+
+.mynewdiv{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(34, 245, 35, 0.2); /*to make the div transparent*/
+    top: 0;
+}
+
+.centerforme{
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+}
+/*navigation bar */
+.navbar ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    width: 100%;
+}
+
+.navbar li{
+    float: left;
+}
+li a{
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+li a:hover{
+    background-color: white;
+    color: #333
+}
+
+.imgwr button{
+    height:40px;
+    border: 1px solid rgba(34, 245, 35, 0.9)
+    color: rgba(34, 245, 35, 0.9)
+    background-color: white;
+    border-radius: 7px;
+    margin: 5px auto
+    text-align: center;
+    left: 50%;
+}
+
+.ourParallax{
+    background-image: url('../media/bbg.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top:200px;
+    padding-bottom:200px;
+    text-align: center;
+    color: white;
+    font-size: 40px;
+}
+
+footer{
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+/*
+input[type="text"]:focus{
+background-color: rgba(34, 245, 35, 0.2)
+
+}
+*/
+.ourfields{
+    display:flex;
+    flex-flow: column-reverse;
+    margin-bottom: 1em;
+    margin: 30px auto;
+    width: 70%;
+
+}
+label, input{
+    transition: all 0.2s;
+    touch-action: manipulation;
+}
+input{
+    font-size: 1.5em;
+    border: 1px solid #ccc;
+    -webkit-appearance: none;
+    appearance: none;
+    border-radius: 0; padding: 0; cursor: text;
+    
+}
+input:focus{
+    border-bottom: 1px solid #444;
+}
+input::placeholder-shown + label{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    transform-origin: left bottom;
+    transform: translate(0,2,125rem) scale(1.5);
+}
+
+::-webkit-input-placeholder{
+    opacity: 0; transition: inherit;
+}
+input:focus::-webkit-input-placeholder{
+    opacity: 1;
+}
+input:not(:placeholder-shown) + label, input:focus +label{
+    transform: translate(0,0) scale(1);
+    cursor: pointer;
+}
+
+textarea::placeholder{
+    opacity: 1;
+}
+
+textarea{
+    resize: none;
+}
+.newContainer{
+    position: relative;
+    width: 40%;
+}
+.image{
+    display: block;
+    width:100%;
+    height: auto;
+}
+.overlay{
+    position: absolute;
+    bottom: 0; left: 0;right: 0;
+    background-color: rgba(34, 245, 35, 0.2);
+    overflow: hidden;
+    width: 100%;
+    transition: 0.5s ease;
+    height: 30px;
+    z-index: 1;
+    
+}
+.newContainer:hover .overlay{
+    height: 100%;
+}
+
+.text{
+    white-space: nowrap;
+    color: white;
+    font-size: 20px;
+    position: absolute;
+    overflow: hidden;
+    top: 50%;
+    left: 50%;
+    transition: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+
+}
